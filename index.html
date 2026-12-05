@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152a32">
+  <title>VISHNU — Museum Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="VISHNU Museum Manager home">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span><strong>VISHNU</strong><small>MUSEUM MANAGER</small></span>
+      </a>
+      <p class="header-note">A little care makes history come alive.</p>
+    </header>
+
+    <section class="game-card" aria-label="Museum Manager game">
+      <section class="level-screen level-screen-intro" id="level2-intro-screen" aria-labelledby="level2-intro-title" aria-modal="true" role="dialog" hidden>
+        <div class="level-screen-panel">
+          <div class="level-screen-mark" aria-hidden="true">II</div>
+          <p class="level-screen-kicker">LEVEL 1 COMPLETE · A NEW CHAPTER</p>
+          <h2 id="level2-intro-title">Welcome to the Grand Gallery</h2>
+          <p class="level-screen-copy">Your museum is thriving. Now curate for a bigger crowd, place five new treasures, and keep the galleries flowing before closing time.</p>
+          <div class="level-preview">
+            <div><strong>10</strong><span>timed phases</span></div>
+            <div><strong>5</strong><span>new treasures</span></div>
+            <div><strong>Moving</strong><span>gallery barriers</span></div>
+          </div>
+          <p class="level-screen-tip">Visitors now expect every display to be filled. Watch the barrier, plan your route, and aim for a perfect match.</p>
+          <div class="level-screen-actions">
+            <button type="button" class="button button-primary" id="start-level2-button">Start Level 2 <span aria-hidden="true">→</span></button>
+            <button type="button" class="button button-quiet" id="restart-from-intro-button">Restart museum</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="level-screen level-screen-complete" id="level2-complete-screen" aria-labelledby="level2-complete-title" aria-modal="true" role="dialog" hidden>
+        <div class="level-screen-panel">
+          <div class="level-screen-mark reward-mark" aria-hidden="true">V</div>
+          <p class="level-screen-kicker">ALL 20 PHASES COMPLETE</p>
+          <h2 id="level2-complete-title">The Grand Gallery is a triumph!</h2>
+          <p class="level-screen-copy">Every gallery is ready, every visitor is delighted. Your Level 2 curation earned:</p>
+          <div class="completion-score">
+            <span>LEVEL 2 CURATION SCORE</span>
+            <strong id="level2-final-score">0</strong>
+            <small>points across 10 timed phases</small>
+          </div>
+          <div class="reward-badge">
+            <span class="reward-spark" aria-hidden="true">✦</span>
+            <span><small>YOUR REWARD</small><strong id="level2-reward-title">Golden Lotus Curator</strong></span>
+          </div>
+          <p class="level-screen-tip" id="level2-reward-copy">A lasting honor for a museum loved by all.</p>
+          <div class="level-screen-actions">
+            <button type="button" class="button button-primary" id="completion-continue-button">Continue <span aria-hidden="true">→</span></button>
+            <button type="button" class="button button-quiet" id="completion-restart-button">Restart museum</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="game-topline">
+        <div>
+          <p class="eyebrow">YOUR MUSEUM, YOUR MASTERPIECE</p>
+          <h1>Make every visit memorable.</h1>
+        </div>
+        <div class="phase-chip" id="phase-chip">PHASE 1 / 20</div>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="game-canvas" width="960" height="600" aria-label="Museum floor. Drag exhibits onto display areas to match visitor preferences.">
+          Your browser does not support HTML Canvas. Please use a current version of Google Chrome.
+        </canvas>
+      </div>
+
+      <div class="game-controls">
+        <p id="status-message" role="status" aria-live="polite">Drag an exhibit from storage onto a display area, then check your layout.</p>
+        <div class="button-row">
+          <button type="button" class="button button-quiet" id="restart-button">Restart game</button>
+          <button type="button" class="button button-quiet" id="retry-button" hidden>Retry phase</button>
+          <button type="button" class="button button-primary" id="check-button">Check layout</button>
+          <button type="button" class="button button-primary" id="continue-button" hidden>Next phase <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>20 phases · 2 levels · Made for curious minds</span>
+      <span>Tip: visitors tell you exactly what they came to see.</span>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
